@@ -1,9 +1,33 @@
-### **Welcome to the Wiki for MxBase!**
-_**MxBase tutorials will be posted on this page!**_
+### **Welcome to MXBASE - WIKI**
+_**¡MxBase tutorials will be posted on this page!**_
 
 🎙️ | [[Discord](https://discord.gg/4K8aHayDsw)]
 
-![https://discord.gg/4K8aHayDsw](https://cdn.discordapp.com/attachments/830548731115208806/831272053960474644/PLANTILLAMINIBANNER2.png)
+***
+![a](https://cdn.discordapp.com/attachments/830548731115208806/830551240861417472/Sin_titulo-1.png)
+
+_**¿You want to participate in the development of MxBase?**_
+
+Send to Maxi#6000 to DM and talk about the dev (Only ES)
+
+***
+
+### _TUTORIALS - MXBASE - **ESSENTIALMODE / ES_EXTENDED**_
+
+_**1 - Starting Money**_
+
+Go to the file named "**essentialmode**" and open the folder "**server**" and open the file named "**util.lua**"
+
+Go to the lines **11** and **12** they will find something that says like:
+
+`['startingCash'] = GetConvar('es_startingCash', '0'),`
+
+`['startingBank'] = GetConvar('es_startingBank', '0'),`
+
+In the '0' change it for the money you want
+
+_**2 - Disable Default Hud**_
+
 
 
 ***
