@@ -10,7 +10,7 @@ _**¿You want to participate in the development of MxBase?**_
 
 Send to Maxi#6000 to DM and talk about the dev (Only ES)
 
-### _TUTORIALS - MXBASE - **ESSENTIALMODE / ES_EXTENDED**_
+### _TUTORIALS - MXBASE - **ESSENTIALMODE / ES_EXTENDED / BASIC CFG & CFX**_
 
 ***
 
@@ -42,17 +42,8 @@ Go to the folder names "**es_extended**" open the folder "**client**" open the f
 
 [479 to 490]
 
--- Menu interactions [WIKI GITHUB MXBASE TUTORIAL]
-Citizen.CreateThread(function()
-	while true do
+***
 
-		Citizen.Wait(0)
 
-		if IsControlJustReleased(0, Keys['F2']) and GetLastInputMethod(2) and not isDead and not ESX.UI.Menu.IsOpen('default', 'es_extended', 'inventory') then
-			ESX.ShowInventory()
-		end
-
-	end
-end)
 
 ***
