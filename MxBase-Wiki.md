@@ -16,7 +16,7 @@ Send to Maxi#6000 to DM and talk about the dev (Only ES)
 
 _**1 - Starting Money**_
 
-Go to the file named "**essentialmode**" and open the folder "**server**" and open the file named "**util.lua**"
+Go to the folder named "**essentialmode**" and open the folder "**server**" and open the file named "**util.lua**"
 
 Go to the lines **11** and **12** they will find something that says like:
 
@@ -28,6 +28,11 @@ In the '0' change it for the money you want
 
 _**2 - Disable Default Hud**_
 
+Go to the folder named "**es_extended**" open the file "**config.lua**" and put in **false** the line 10:
+
+`Config.EnableHud = true` -- Change true to false
+
+_**`3 - Disable Default Inventory**_
 
 
 ***
