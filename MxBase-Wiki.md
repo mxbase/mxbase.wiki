@@ -42,7 +42,6 @@ Go to the folder names "**es_extended**" open the folder "**client**" open the f
 
 [479 to 490]
 
-`
 -- Menu interactions [WIKI GITHUB MXBASE TUTORIAL]
 Citizen.CreateThread(function()
 	while true do
@@ -55,6 +54,5 @@ Citizen.CreateThread(function()
 
 	end
 end)
-`
 
 ***
